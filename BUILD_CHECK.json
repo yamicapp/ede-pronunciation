@@ -1,0 +1,11 @@
+{
+  "speech_synthesis_used": true,
+  "default_rate_1x": true,
+  "rate_075_present": true,
+  "rate_05_present": true,
+  "word_tap_present": true,
+  "fragment_text_parser_present": true,
+  "no_external_runtime_resources": true,
+  "uses_textContent_not_innerHTML_for_sentence": true,
+  "all_pass": true
+}

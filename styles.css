@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP",
+    "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+  background: #f6f7f9;
+  color: #1f2937;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(720px, 100%);
+  margin: 0 auto;
+  padding:
+    max(24px, env(safe-area-inset-top))
+    16px
+    max(32px, env(safe-area-inset-bottom));
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.brand {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 2px 0 0;
+  font-size: clamp(1.7rem, 6vw, 2.5rem);
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: #4b5563;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d7dce2;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.sentence {
+  min-height: 88px;
+  margin-bottom: 22px;
+  font-size: clamp(1.65rem, 7vw, 2.5rem);
+  font-weight: 650;
+  line-height: 1.55;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.word-button {
+  display: inline;
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  padding: 2px 3px;
+  margin: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.word-button:hover,
+.word-button:focus-visible {
+  background: #eef3ff;
+  outline: 2px solid #315efb;
+  outline-offset: 1px;
+}
+
+.punctuation {
+  white-space: pre-wrap;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.primary-button,
+.secondary-button,
+.rate-button {
+  min-height: 48px;
+  border-radius: 12px;
+  border: 1px solid #b7bec8;
+  padding: 10px 16px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.primary-button {
+  border-color: #1d4ed8;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.secondary-button {
+  background: #ffffff;
+  color: #1f2937;
+}
+
+.primary-button:focus-visible,
+.secondary-button:focus-visible,
+.rate-button:focus-visible {
+  outline: 3px solid #93b4ff;
+  outline-offset: 2px;
+}
+
+.rate-panel {
+  margin: 20px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.rate-panel legend {
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.rate-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.rate-button {
+  background: #ffffff;
+  font-weight: 700;
+}
+
+.rate-button.selected {
+  border-color: #1d4ed8;
+  background: #eef3ff;
+  color: #163eb5;
+}
+
+.hint {
+  margin: 18px 0 0;
+  text-align: center;
+  color: #4b5563;
+}
+
+.status {
+  min-height: 1.6em;
+  margin-top: 10px;
+  text-align: center;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.help-card {
+  margin-top: 16px;
+}
+
+.help-card h2 {
+  margin-top: 0;
+}
+
+.example-label {
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+code {
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.footer {
+  margin-top: 18px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 420px) {
+  .card {
+    padding: 16px;
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .rate-button {
+    padding-inline: 8px;
+  }
+}

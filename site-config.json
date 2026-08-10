@@ -1,0 +1,17 @@
+{
+  "schema": "ede.pronunciation-player-config/1",
+  "version": "1.0.0",
+  "base_url": "https://yamicapp.github.io/ede-pronunciation/",
+  "transport": "url_fragment",
+  "fragment_key": "text",
+  "default_language": "en-US",
+  "default_rate": 1.0,
+  "allowed_rates": [
+    1.0,
+    0.75,
+    0.5
+  ],
+  "word_tap_speech": true,
+  "paid_tts": false,
+  "fixed_audio_files": false
+}
